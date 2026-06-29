@@ -1,0 +1,17 @@
+{
+  "predict_request_default": {
+    "asset": "BTC",
+    "timeframe": "5m",
+    "include_scaling": true
+  },
+  "predict_request_eth_15m": {
+    "asset": "ETH",
+    "timeframe": "15m",
+    "include_scaling": true
+  },
+  "predict_request_no_scaling": {
+    "asset": "BTC",
+    "timeframe": "1m",
+    "include_scaling": false
+  }
+}

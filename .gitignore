@@ -1,0 +1,91 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Type checking
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Linting
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Runtime files
+*.pid
+*.lock
+
+# SQLite databases
+*.db
+*.sqlite3
+
+# Cache
+.cache/
+
+# uv
+.uv/
+.python-version
+
+# Local configuration
+config.local.*
+*.local
+
+# Docker overrides
+docker-compose.override.yml
+
+# Secrets
+secrets/
+credentials.json
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Generated files
+reports/
+artifacts/
+
+# Node (if frontend is added later)
+node_modules/
