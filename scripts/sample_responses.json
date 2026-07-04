@@ -1,0 +1,99 @@
+{
+  "predict_response": {
+    "success": true,
+    "decision": {
+      "id": "dec-e1f2a3b4c5d6",
+      "asset": "BTC",
+      "timeframe": "5m",
+      "signal": "BUY",
+      "direction": "UP",
+      "prediction": {
+        "asset": "BTC",
+        "timeframe": "5m",
+        "direction": "UP",
+        "probability": 0.725,
+        "confidence": 0.81,
+        "future_return_estimate": 0.0014,
+        "model_name": "kronos-simulation",
+        "predicted_at": "2026-06-29T22:50:00Z",
+        "metadata": {
+          "start_price": 65420.5
+        }
+      },
+      "risk": {
+        "kelly_percent": 0.125,
+        "recommended_position_size": 1250.0,
+        "expected_value": 0.082,
+        "risk_score": 0.42,
+        "max_loss": 1250.0,
+        "bankroll": 10000.0,
+        "clamped": false
+      },
+      "market_probability": 0.54,
+      "polymarket_probability": 0.55,
+      "kalshi_probability": 0.53,
+      "ensemble_confidence": 0.78,
+      "reasoning": "Technical analysis shows a double bottom formation. Polymarket sentiment is bullish at 55%. Kalshi is at 53%. The Kelly criterion suggests 12.5% exposure based on high expected value.",
+      "created_at": "2026-06-29T22:50:00Z",
+      "metadata": {}
+    },
+    "scaling_results": {
+      "prediction_1m": {
+        "asset": "BTC",
+        "timeframe": "1m",
+        "direction": "UP",
+        "probability": 0.58,
+        "confidence": 0.65,
+        "future_return_estimate": 0.0003,
+        "model_name": "kronos-simulation",
+        "predicted_at": "2026-06-29T22:50:00Z",
+        "metadata": {}
+      },
+      "prediction_5m": {
+        "asset": "BTC",
+        "timeframe": "5m",
+        "direction": "UP",
+        "probability": 0.725,
+        "confidence": 0.81,
+        "future_return_estimate": 0.0014,
+        "model_name": "kronos-simulation",
+        "predicted_at": "2026-06-29T22:50:00Z",
+        "metadata": {}
+      },
+      "prediction_15m": {
+        "asset": "BTC",
+        "timeframe": "15m",
+        "direction": "UP",
+        "probability": 0.62,
+        "confidence": 0.78,
+        "future_return_estimate": 0.0028,
+        "model_name": "kronos-simulation",
+        "predicted_at": "2026-06-29T22:50:00Z",
+        "metadata": {}
+      },
+      "sequential_5m_predictions": ["UP", "UP", "DOWN"],
+      "historical_accuracy": 0.64,
+      "resolved_predictions_count": 0
+    },
+    "arbitrage_detected": false,
+    "arbitrage_details": null,
+    "processing_time_ms": 142.5,
+    "timestamp": "2026-06-29T22:50:01Z",
+    "errors": []
+  },
+  "health_response": {
+    "status": "healthy",
+    "version": "1.0.0",
+    "uptime_seconds": 324.5,
+    "agents_status": {
+      "SearchAgent": "available",
+      "MarketAgent": "available",
+      "PredictionAgent": "available",
+      "RiskManagementAgent": "available",
+      "DecisionAgent": "available",
+      "FeedbackAgent": "available",
+      "KronosModel": "simulation_fallback"
+    },
+    "timestamp": "2026-06-29T22:52:00Z"
+  }
+}
